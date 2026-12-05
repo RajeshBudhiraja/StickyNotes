@@ -9,13 +9,13 @@ import SwiftUI
 
 struct RoomBackgroundView: View {
     
-    var roomModal: RoomModal
+    @State var wallModal: WallModal
     
     var body: some View {
-        if let wallColor = roomModal.wall.color {
+        if let wallColor = wallModal.color?.color {
             wallColor
                 .ignoresSafeArea(.all)
-        } else if let image = roomModal.wall.image {
+        } else if let image = wallModal.image {
             image
                 .resizable()
                 .ignoresSafeArea(.all)
