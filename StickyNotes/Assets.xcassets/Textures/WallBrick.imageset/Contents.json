@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "wall-brick.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -2,16 +2,14 @@ import SwiftUI
 import Playgrounds
 
 struct ContentView: View {
+    
+    private let roomModal = RoomModal(wall: .init(color: .red), board: .init(material: .cork, size: .office))
+    
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        RoomBackgroundView(roomModal: roomModal)
     }
 }
 
 #Preview {
     ContentView()
-}
-
-#Playground {
-    _ = 1 + 2
 }
