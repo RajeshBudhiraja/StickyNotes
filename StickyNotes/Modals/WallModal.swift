@@ -33,7 +33,24 @@ enum WallColors {
     }
 }
 
+enum WallImage {
+    case oakSlats
+    case ceramicTile
+    case homeBrick
+    
+    var image: Image {
+        switch self {
+        case .oakSlats:
+            Image(.wallWood)
+        case .ceramicTile:
+            Image(.wallTiles)
+        case .homeBrick:
+            Image(.wallBrick)
+        }
+    }
+}
+
 struct WallModal {
     var color: WallColors?
-    var image: Image?
+    var image: WallImage?
 }

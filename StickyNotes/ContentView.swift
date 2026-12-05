@@ -3,8 +3,8 @@ import Playgrounds
 
 struct ContentView: View {
     
-    private let boardModal = BoardModal(material: .slate, size: .office)
-    private let wallModal = WallModal(color: .sage)
+    private let boardModal = BoardModal(material: .glass, size: .office)
+    private let wallModal = WallModal(image: .homeBrick)
     
     var body: some View {
         let boardSize = boardModal.size.size
